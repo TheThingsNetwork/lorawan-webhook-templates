@@ -18,7 +18,7 @@ fields:
 format: json
 headers:
   projectId: "{project_Id}"
-create-downlink-api-key: false
+create-downlink-api-key: true
 base-url: https://{server_instance}/TheThings/Data
 paths:
   uplink-message: ""
