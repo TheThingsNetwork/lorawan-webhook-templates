@@ -3,7 +3,7 @@ name: Lumra
 description: Seal each uplink into a tamper-evident, independently verifiable record of device telemetry
 logo-url: https://raw.githubusercontent.com/PriviNet1/lorawan-webhook-templates/1229c8cb370435e6441a061d54cd975ce3b00bd1/assets/lumra-square.svg
 info-url: https://privinet.net/
-documentation-url: https://privinet.net/ttn.html
+documentation-url: https://privinet.net/ttn
 tts-documentation-url: https://www.thethingsindustries.com/docs/integrations/cloud-integrations/
 fields:
   - id: api_key
@@ -16,5 +16,5 @@ headers:
 create-downlink-api-key: false
 base-url: https://api.privinet.net
 paths:
-  uplink-message: /v1/ingest/raw
+  uplink-message: /v1/ingest/lorawan
 
